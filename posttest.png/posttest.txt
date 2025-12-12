@@ -1,0 +1,2 @@
+echo "sore cerah"
+./caesar.sh encode pos
